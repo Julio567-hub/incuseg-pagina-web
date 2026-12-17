@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" preserveAspectRatio="xMidYMid slice">
+<defs><radialGradient id="g" cx=".5" cy=".45" r=".7"><stop offset="0" stop-color="#1a1710"/><stop offset="1" stop-color="#06070a"/></radialGradient></defs>
+<rect width="600" height="420" fill="url(#g)"/>
+<g fill="none" stroke="#f0a818"><circle cx="300" cy="200" r="70" stroke-opacity="0.9" stroke-dasharray="0"/><circle cx="300" cy="200" r="110" stroke-opacity="0.4" stroke-dasharray="4 6"/><circle cx="300" cy="200" r="150" stroke-opacity="0.25" stroke-dasharray="1 8"/><circle cx="300" cy="200" r="190" stroke-opacity="0.15" stroke-dasharray="0"/><circle cx="450" cy="200" r="4" fill="#f0a818" stroke="none"/><circle cx="406" cy="306" r="4" fill="#f0a818" stroke="none"/><circle cx="300" cy="350" r="4" fill="#f0a818" stroke="none"/><circle cx="194" cy="306" r="4" fill="#f0a818" stroke="none"/><circle cx="150" cy="200" r="4" fill="#f0a818" stroke="none"/><circle cx="194" cy="94" r="4" fill="#f0a818" stroke="none"/><circle cx="300" cy="50" r="4" fill="#f0a818" stroke="none"/><circle cx="406" cy="94" r="4" fill="#f0a818" stroke="none"/>
+<path d="M300 140 L345 158 V200 C345 230 325 252 300 262 C275 252 255 230 255 200 V158 Z" fill="#0b0c10" stroke-width="2.5"/>
+<circle cx="300" cy="198" r="22" stroke-width="2"/><path d="M300 176 V170 M300 226 V220 M278 198 H272 M322 198 H328" stroke-width="2"/></g>
+</svg>
